@@ -1,4 +1,4 @@
-## Updated on 2026.12.07
+## Updated on 2026.12.15
 
 <details><summary>Table of Contents</summary><ol>
 <li><a href=#quantization>Quantization</a></li>
